@@ -257,5 +257,4 @@ secure-hybrid-datacenter/
 
 
 - Fully connected frontend and backend
-- Pre-populated realistic Cisco enterprise topologies
-- 100% locally runnable with zero paid cloud dependency
+
