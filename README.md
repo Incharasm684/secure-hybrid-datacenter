@@ -1,12 +1,12 @@
 # Secure Hybrid Data Center Security Simulator
 
-[![Cisco Virtual Internship 2026](https://img.shields.io/badge/Cisco%20Virtual%20Internship-2026-005073?style=for-the-badge&logo=cisco&logoColor=white)](https://www.cisco.com)
+
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3.4+-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 [![Zero-Trust](https://img.shields.io/badge/Architecture-Zero--Trust%20Microsegmentation-10B981?style=for-the-badge)](https://www.cisco.com/c/en/us/products/security/zero-trust.html)
 
-A professional, full-stack cybersecurity architecture simulation and Security Operations Center (SOC) dashboard built for the **Cisco Virtual Internship 2026**.
+A professional, full-stack cybersecurity architecture simulation and Security Operations Center (SOC) dashboard.
 
 This platform demonstrates how modern **hybrid enterprise network security, cloud VPC segmentation, stateful Cloud Security Groups, IAM Role-Based Access Control (RBAC), and Kubernetes Calico Network Policies** work synergistically to contain advanced cyber threats.
 
