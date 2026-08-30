@@ -255,10 +255,7 @@ secure-hybrid-datacenter/
 
 ---
 
-## 🏆 Cisco Virtual Internship 2026 Submission Note
 
-This project is built from scratch as an end-to-end working system. It contains:
-- Complete source code with zero placeholder or stub functions
 - Fully connected frontend and backend
 - Pre-populated realistic Cisco enterprise topologies
 - 100% locally runnable with zero paid cloud dependency
